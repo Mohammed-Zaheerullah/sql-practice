@@ -79,7 +79,7 @@ values(101,"Taj hotel",700,"Hyderabad","India"),
 select * from hotel;
 SET sql_safe_updates = 0;
 update hotel 
-set Roomprice = 1100
+set Roomprice = 1200
 where hotelID = 102;
 delete from hotel
 where hotelID = 101;
